@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Primary SEO Meta Tags -->
+  <title>GDG Fest | Community Developer Festival (Demo)</title>
+  <meta name="description" content="Demo website for GDG Fest at ITER, SOA University, Bhubaneswar — a community festival of talks, hands-on workshops, and a hackathon for student developers and tech enthusiasts.">
+  <meta name="author" content="Shivam Kumar Pani">
+  <meta name="theme-color" content="#0B0F19">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GDG Fest | Community Developer Festival (Demo)">
+  <meta property="og:description" content="Talks, workshops, and a hackathon for student developers and tech enthusiasts at ITER, SOA University, Bhubaneswar.">
+  <meta property="og:image" content="assets/og-image.svg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GDG Fest | Community Developer Festival (Demo)">
+  <meta name="twitter:description" content="Talks, workshops, and a hackathon for student developers and tech enthusiasts.">
+  <meta name="twitter:image" content="assets/og-image.svg">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&display=swap">
+
+  <!-- Progressive Enhancement Flag -->
+  <script>document.documentElement.classList.add("js");</script>
+
+  <!-- Stylesheet & Scripts -->
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+
+  <!-- Structured Data (JSON-LD Event) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "GDG Fest (Demo)",
+    "description": "A community festival of talks, workshops, and a hackathon for student developers and tech enthusiasts.",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "BGA A, ITER, SOA University",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Bhubaneswar",
+        "addressRegion": "Odisha",
+        "addressCountry": "IN"
+      }
+    }
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Accessibility Skip Link -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scroll-progress" role="progressbar" aria-label="Page scroll progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+
+  <!-- =========================================================
+       1. PRIMARY NAVIGATION
+  ========================================================== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#home" aria-label="GDG Fest — Back to top">
+        <span class="brand__dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="brand__name">GDG Fest</span>
+      </a>
+
+      <nav class="nav__menu" id="site-nav" aria-label="Primary Navigation">
+        <ul class="nav__list">
+          <li><a class="nav__link is-active" href="#home" aria-current="page">Home</a></li>
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#schedule">Schedule</a></li>
+          <li><a class="nav__link" href="#speakers">Speakers</a></li>
+          <li><a class="nav__link" href="#tracks">Workshops</a></li>
+          <li><a class="nav__link" href="#faq">FAQ</a></li>
+          <li><a class="nav__link" href="#venue">Venue</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav__actions">
+        <a class="btn btn--primary nav__cta" href="#register">Register</a>
+
+        <button
+          class="nav__toggle"
+          id="menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open navigation menu">
+          <span class="nav__bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       MAIN CONTENT
+  ========================================================== -->
+  <main id="main">
+
+    <!-- =====================================================
+         2. HERO SECTION
+    ====================================================== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__glow hero__glow--blue" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--violet" aria-hidden="true"></div>
+
+      <div class="container grid-12 hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow anim anim-1">// GDG FEST · LEARN · BUILD · CONNECT</p>
+          <h1 id="hero-title" class="anim anim-2">
+            Build <span class="gradient-text">what's next</span>, together.
+          </h1>
+          <p class="hero__lead anim anim-3">
+            A community festival of talks, workshops, and a hackathon for student developers and tech enthusiasts.
+          </p>
+
+          <ul class="chips anim anim-3" aria-label="Event summary">
+            <li class="chip">
+              <span class="icon" data-icon="calendar" aria-hidden="true"></span>
+              <span>Date: <strong id="chip-date">To be announced</strong></span>
+            </li>
+            <li class="chip">
+              <span class="icon" data-icon="pin" aria-hidden="true"></span>
+              <span>Venue: ITER, SOA University, Bhubaneswar</span>
+            </li>
+            <li class="chip">
+              <span class="icon" data-icon="ticket" aria-hidden="true"></span>
+              <span>Cost: To be announced</span>
+            </li>
+          </ul>
+
+          <div class="hero__cta anim anim-4">
+            <a class="btn btn--primary" href="#register">Register now</a>
+            <a class="btn btn--secondary" href="#schedule">Explore the schedule</a>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="codewin">
+            <div class="codewin__bar">
+              <span class="brand__dots"><i></i><i></i><i></i><i></i></span>
+              <span class="codewin__title">festival.config.js</span>
+            </div>
+<pre class="codewin__body"><code><span class="c-mute">// build mode: on</span>
+<span class="c-violet">const</span> festival = {
+  name: <span class="c-green">"GDG Fest"</span>,
+  date: <span class="c-green">"To be announced"</span>,
+  tracks: [<span class="c-yellow">"Talks"</span>, <span class="c-yellow">"Workshops"</span>,
+           <span class="c-yellow">"Hackathon"</span>],
+  you: <span class="c-blue">"invited"</span>
+};</code></pre>
+          </div>
+          <span class="float-tag float-tag--talks">Talks</span>
+          <span class="float-tag float-tag--workshops">Workshops</span>
+          <span class="float-tag float-tag--hackathon">Hackathon</span>
+          <span class="hero__badge">Sample festival pass</span>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#about" aria-label="Scroll to About section">
+        <span aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- =====================================================
+         3. ABOUT SECTION
+    ====================================================== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container grid-12 about__grid">
+        <div class="about__text reveal">
+          <p class="eyebrow">// about</p>
+          <h2 id="about-title">What is GDG Fest?</h2>
+          <p>
+            GDG Fest is a community-run developer festival built around three simple ideas: learn something new, build something real, and meet people who love technology.
+          </p>
+          <p>
+            Expect a mix of talks, hands-on workshops, and a hackathon, with space to ask questions and find mentors. Specific details will be shared by the organizers once they are confirmed.
+          </p>
+        </div>
+
+        <div class="stats" id="stats" aria-label="Festival metrics">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         4. HIGHLIGHTS (BENTO GRID)
+    ====================================================== -->
+    <section class="section" id="highlights" aria-labelledby="highlights-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">// highlights</p>
+          <h2 id="highlights-title">What's happening</h2>
+        </header>
+
+        <div class="bento" id="highlights-grid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         5. SCHEDULE SECTION
+    ====================================================== -->
+    <section class="section" id="schedule" aria-labelledby="schedule-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">// schedule</p>
+          <h2 id="schedule-title">Schedule</h2>
+          <p class="muted">Dates to be announced. Sample sessions shown.</p>
+        </header>
+
+        <div class="schedule__controls reveal">
+          <div class="tabs" id="day-tabs" role="tablist" aria-label="Festival days"></div>
+          <div class="chips-row" id="filter-chips" role="group" aria-label="Filter sessions by track"></div>
+        </div>
+
+        <div class="schedule__list" id="schedule-panel" role="tabpanel" tabindex="0">
+          <!-- Populated dynamically by script.js -->
+        </div>
+        <p class="visually-hidden" id="schedule-live" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         6. SPEAKERS & MENTORS
+    ====================================================== -->
+    <section class="section" id="speakers" aria-labelledby="speakers-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">// speakers &amp; mentors</p>
+          <h2 id="speakers-title">Speakers and mentors</h2>
+          <p class="muted">Sample lineup for this demo. Final speakers and sessions: to be announced.</p>
+        </header>
+
+        <div class="speakers" id="speakers-grid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+
+        <p class="speakers__cta reveal">
+          <a class="link" href="#venue">Want to speak or mentor?</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         7. WORKSHOPS & HACKATHON
+    ====================================================== -->
+    <section class="section" id="tracks" aria-labelledby="tracks-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">// workshops &amp; hackathon</p>
+          <h2 id="tracks-title">Workshops and hackathon</h2>
+        </header>
+
+        <div class="tabs reveal" id="tracks-tabs" role="tablist" aria-label="Workshops or hackathon">
+          <button
+            class="tab"
+            role="tab"
+            id="tab-workshops"
+            aria-selected="true"
+            aria-controls="panel-workshops"
+            type="button">
+            Workshops
+          </button>
+          <button
+            class="tab"
+            role="tab"
+            id="tab-hackathon"
+            aria-selected="false"
+            aria-controls="panel-hackathon"
+            tabindex="-1"
+            type="button">
+            Hackathon
+          </button>
+        </div>
+
+        <div class="tabpanel" id="panel-workshops" role="tabpanel" aria-labelledby="tab-workshops" tabindex="0">
+          <div class="cards-3" id="workshops-grid">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </div>
+
+        <div class="tabpanel" id="panel-hackathon" role="tabpanel" aria-labelledby="tab-hackathon" tabindex="0" hidden>
+          <div class="hack">
+            <div class="hack__info" id="hackathon-info"></div>
+            <ol class="timeline" id="timeline" aria-label="Hackathon phases"></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         8. REGISTRATION & LIVE PASS PREVIEW
+    ====================================================== -->
+    <section class="section" id="register" aria-labelledby="register-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">// register</p>
+          <h2 id="register-title">Save your seat</h2>
+          <p class="muted">Add sessions to My Fest Day, then fill in the form. Your sample pass updates as you go.</p>
+        </header>
+
+        <div class="grid-12 reg__grid">
+          <div class="reg__form card reveal">
+            <form id="reg-form" novalidate>
+              <div class="field">
+                <label for="f-name">Full name</label>
+                <input id="f-name" name="fullName" type="text" autocomplete="name" required aria-describedby="err-name">
+                <p class="field__error" id="err-name" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="f-email">Email</label>
+                <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="err-email">
+                <p class="field__error" id="err-email" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="f-org">College or organization</label>
+                <input id="f-org" name="organization" type="text" autocomplete="organization" required aria-describedby="err-org">
+                <p class="field__error" id="err-org" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="f-role">Role</label>
+                <select id="f-role" name="role" required aria-describedby="err-role">
+                  <option value="">Select your role</option>
+                  <option value="Student">Student</option>
+                  <option value="Developer">Developer</option>
+                  <option value="Mentor">Mentor</option>
+                  <option value="Other">Other</option>
+                </select>
+                <p class="field__error" id="err-role" aria-live="polite"></p>
+              </div>
+
+              <fieldset class="field" id="fs-interests" aria-describedby="err-interests">
+                <legend>Interests</legend>
+                <div class="checks">
+                  <label class="check">
+                    <input type="checkbox" name="interests" value="Talks">
+                    <span>Talks</span>
+                  </label>
+                  <label class="check">
+                    <input type="checkbox" name="interests" value="Workshops">
+                    <span>Workshops</span>
+                  </label>
+                  <label class="check">
+                    <input type="checkbox" name="interests" value="Hackathon">
+                    <span>Hackathon</span>
+                  </label>
+                </div>
+                <p class="field__error" id="err-interests" aria-live="polite"></p>
+              </fieldset>
+
+              <div class="field">
+                <label class="check check--consent">
+                  <input id="f-consent" name="consent" type="checkbox" aria-describedby="err-consent">
+                  <span>I understand this is a demo and agree to be contacted about the festival (demo only).</span>
+                </label>
+                <p class="field__error" id="err-consent" aria-live="polite"></p>
+              </div>
+
+              <div class="form-error" id="form-error" role="alert" hidden>
+                <p><strong>Something went wrong.</strong> This is the demo error state. Nothing was sent.</p>
+                <button class="btn btn--secondary" type="button" id="retry-btn">Retry</button>
+              </div>
+
+              <button class="btn btn--primary btn--block" type="submit" id="submit-btn">
+                <span class="btn__label">Submit registration</span>
+                <span class="spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-note">This is a demo form. Nothing is sent or stored.</p>
+            </form>
+
+            <div class="success" id="form-success" tabindex="-1" hidden>
+              <span class="success__icon" data-icon="check" aria-hidden="true"></span>
+              <h3>You're in (demo)!</h3>
+              <p id="success-text">Thanks. This was a demo registration, so nothing was sent or stored.</p>
+              <div class="success__actions">
+                <button class="btn btn--primary" type="button" id="print-btn">Print</button>
+                <button class="btn btn--secondary" type="button" id="copy-btn">Copy summary</button>
+                <button class="btn btn--secondary" type="button" id="again-btn">Register another</button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="pass reveal" id="pass" aria-label="Sample festival pass preview">
+            <div class="pass__top">
+              <span class="brand">
+                <span class="brand__dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                <span class="brand__name">GDG Fest</span>
+              </span>
+              <span class="tag tag--networking">Sample pass</span>
+            </div>
+
+            <p class="pass__label">Attendee</p>
+            <p class="pass__name" id="pass-name">Your name</p>
+            <p class="pass__role" id="pass-role">Role: not selected</p>
+
+            <div class="pass__sessions">
+              <p class="pass__label">My Fest Day: <span id="pass-count">0</span> sessions</p>
+              <ul id="pass-list">
+                <li class="muted">No sessions added yet.</li>
+              </ul>
+            </div>
+
+            <div class="pass__pattern" aria-hidden="true"></div>
+            <p class="pass__status" id="pass-status" hidden>Demo registration complete</p>
+            <p class="pass__note">Decorative sample pass. Not a real ticket.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         9. PARTNERS SECTION
+    ====================================================== -->
+    <section class="section" id="partners" aria-labelledby="partners-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">// partners</p>
+          <h2 id="partners-title">Partners</h2>
+          <p class="muted">Sample partners for this demo. Final partners: to be announced.</p>
+        </header>
+
+        <div class="sponsors" id="sponsors">
+          <!-- Populated dynamically by script.js -->
+        </div>
+
+        <p class="speakers__cta reveal">
+          <a class="link" href="#venue">Partner with us</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         10. FAQ SECTION
+    ====================================================== -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">// faq</p>
+          <h2 id="faq-title">Frequently asked questions</h2>
+        </header>
+
+        <div class="faq" id="faq-list">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         11. VENUE & CONTACT SECTION
+    ====================================================== -->
+    <section class="section" id="venue" aria-labelledby="venue-title">
+      <div class="container grid-12 venue__grid">
+        <div class="venue__info reveal">
+          <p class="eyebrow">// venue &amp; contact</p>
+          <h2 id="venue-title">Venue and contact</h2>
+
+          <address class="venue__address">
+            <ul class="info-list">
+              <li>
+                <span class="icon" data-icon="pin" aria-hidden="true"></span>
+                <span>Venue: BGA A, ITER, SOA University, Bhubaneswar</span>
+              </li>
+              <li>
+                <span class="icon" data-icon="mail" aria-hidden="true"></span>
+                <span>Email: <a class="link" href="mailto:gdgfest@gmail.com">gdgfest@gmail.com</a></span>
+              </li>
+              <li>
+                <span class="icon" data-icon="message" aria-hidden="true"></span>
+                <span>Social: <a class="link" href="https://www.gdgfest.com" target="_blank" rel="noopener noreferrer">www.gdgfest.com</a></span>
+              </li>
+            </ul>
+          </address>
+
+          <p>
+            <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=ITER+SOA+Deemed+to+be+University+Bhubaneswar" target="_blank" rel="noopener noreferrer">
+              Open in Google Maps
+            </a>
+          </p>
+          <p class="muted">Want to speak, mentor, or partner? Write to us using the email above.</p>
+        </div>
+
+        <div class="map reveal">
+          <span class="map__pin" data-icon="pin" aria-hidden="true"></span>
+          <span class="map__label">ITER, SOA Deemed to be University, Bhubaneswar</span>
+          <iframe
+            class="map__frame"
+            title="Map showing ITER, SOA Deemed to be University, Bhubaneswar"
+            src="https://www.google.com/maps?q=ITER+SOA+Deemed+to+be+University+Bhubaneswar&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       12. SITE FOOTER
+  ========================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="#home" aria-label="GDG Fest — Back to top">
+            <span class="brand__dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span class="brand__name">GDG Fest</span>
+          </a>
+          <p class="muted footer__note">All event details are sample content until confirmed.</p>
+        </div>
+
+        <nav aria-label="Footer Navigation">
+          <ul class="footer__links">
+            <li><a class="link" href="#about">About</a></li>
+            <li><a class="link" href="#schedule">Schedule</a></li>
+            <li><a class="link" href="#speakers">Speakers</a></li>
+            <li><a class="link" href="#register">Register</a></li>
+            <li><a class="link" href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__social">
+          <p class="pass__label">Social (placeholders)</p>
+          <div class="socials">
+            <span class="social" role="img" aria-label="Website placeholder">
+              <span data-icon="globe" aria-hidden="true"></span>
+            </span>
+            <span class="social" role="img" aria-label="Community chat placeholder">
+              <span data-icon="message" aria-hidden="true"></span>
+            </span>
+            <span class="social" role="img" aria-label="Email placeholder">
+              <span data-icon="mail" aria-hidden="true"></span>
+            </span>
+          </div>
+          <p class="footer__demo">
+            <a class="link" href="#register" id="demo-error-link">Demo: show error state</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="muted">© 2026 GDG Fest (Demo). Community festival showcase.</p>
+        <p class="muted">Developed by <strong>Shivam Kumar Pani</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       FLOATING UI & MY FEST DAY DRAWER
+  ========================================================== -->
+  <button class="fab fab--day" id="myday-btn" type="button" aria-haspopup="dialog" aria-controls="drawer">
+    <span class="icon" data-icon="calendar" aria-hidden="true"></span>
+    <span>My day</span>
+    <span class="fab__count" id="myday-count" aria-label="0 sessions">0</span>
+  </button>
+
+  <button class="fab fab--top" id="backtop" type="button" aria-label="Back to top">
+    <span class="icon" data-icon="arrowup" aria-hidden="true"></span>
+  </button>
+
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="drawer__head">
+      <h2 id="drawer-title">My Fest Day</h2>
+      <button class="icon-btn" id="drawer-close" type="button" aria-label="Close My Fest Day panel">
+        <span data-icon="x" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <div class="drawer__body">
+      <p class="drawer__empty" id="drawer-empty">
+        No sessions yet. <a class="link" href="#schedule" id="drawer-empty-link">Browse the schedule</a> and press "Add to my day".
+      </p>
+      <p class="drawer__clash" id="drawer-clash" hidden>
+        Some sessions overlap in time. You can keep both, but you cannot attend both.
+      </p>
+      <ul class="mini-list" id="drawer-list"></ul>
+    </div>
+
+    <div class="drawer__foot">
+      <a class="btn btn--primary btn--block" href="#register" id="drawer-register">Go to registration</a>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
